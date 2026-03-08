@@ -1,0 +1,7 @@
+project_id = "yigmlgwjiaazaopmelsk"
+
+[functions.analyze-resume]
+verify_jwt = false
+
+[functions.generate-cover-letter]
+verify_jwt = false
